@@ -1,3 +1,39 @@
+
+def fetch_live_ai_giants(cst_tz):
+    import urllib.request
+    import xml.etree.ElementTree as ET
+    from urllib.parse import quote
+    from datetime import datetime
+    now_str = datetime.now(cst_tz).strftime("%Y-%m-%d %H:%M CST")
+    queries = [
+        ("OpenAI", "OpenAI GPT OR ChatGPT OR Sora"),
+        ("Google DeepMind", "Google DeepMind Gemini"),
+        ("Anthropic", "Anthropic Claude"),
+        ("Meta AI", "Meta AI Llama"),
+        ("中國前沿 (DeepSeek / Qwen)", "DeepSeek OR Qwen AI"),
+    ]
+    results = []
+    for org, q in queries:
+        url = f"https://news.google.com/rss/search?q={quote(q)}+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                root = ET.fromstring(resp.read())
+            item = root.find("./channel/item")
+            if item is not None:
+                title = item.findtext("title", "").rsplit(" - ", 1)[0]
+                link = item.findtext("link", "")
+                results.append({
+                    "org": org,
+                    "title": title,
+                    "summary": f"近 24 小時最新動態（更新於 {now_str}）",
+                    "timestamp": now_str,
+                    "sourceUrl": link,
+                })
+        except Exception as e:
+            print(f"[WARN] {org} RSS 抓取失敗: {e}")
+    return results
+
 #!/usr/bin/env python3
 """
 麥克在幹嘛 (Web 端) 靜態資料同步與打包腳本
