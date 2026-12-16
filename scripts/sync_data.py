@@ -1,4 +1,23 @@
 
+def _apply_live_ai_patch(payload):
+    from datetime import datetime, timezone, timedelta
+    import glob, os
+    cst = timezone(timedelta(hours=8))
+    now_str = datetime.now(cst).strftime("%Y-%m-%d %H:%M CST")
+    if "fetch_live_ai_giants" in globals():
+        live = fetch_live_ai_giants(cst)
+        if live:
+            payload["aiUpdates"] = live
+    # 同步讀取 Data_Pipeline 內最新的 AI 掃描 Markdown 報告
+    md_files = sorted(glob.glob("../Data_Pipeline/**/*.md", recursive=True), key=os.path.getmtime, reverse=True)
+    if md_files and isinstance(payload.get("dailyScanReport"), dict):
+        latest_md = Path(md_files[0])
+        payload["dailyScanReport"]["updatedAt"] = now_str
+        payload["dailyScanReport"]["title"] = f"AI 每日掃描獨立報告 ({datetime.now(cst).strftime('%Y/%m/%d')})"
+        payload["dailyScanReport"]["content"] = latest_md.read_text(encoding="utf-8")
+    return payload
+
+
 def fetch_live_ai_giants(cst_tz):
     import urllib.request
     import xml.etree.ElementTree as ET
@@ -896,7 +915,7 @@ def generate_dashboard(fetch_live: bool = False):
         dashboard["aiUpdates"], dashboard["dailyScanReport"]
     )
     with open(DATA_OUT / "dashboard.json", "w", encoding="utf-8") as fp:
-        json.dump(dashboard, fp, ensure_ascii=False, indent=2)
+        json.dump((_apply_live_ai_patch(dashboard) if "aiUpdates" in dashboard else dashboard), fp, ensure_ascii=False, indent=2)
     print("[Dashboard] 已產出 public/data/dashboard.json")
 
 
