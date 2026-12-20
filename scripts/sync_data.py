@@ -1,4 +1,33 @@
 
+def _scan_sub_albums(loc_dir, parent_slug, dest_dir, safe_fn):
+    sub_albums = []
+    exts = {".jpg", ".jpeg", ".png", ".webp"}
+    for sub_dir in sorted(d for d in loc_dir.iterdir() if d.is_dir() and not d.name.startswith(".")):
+        sub_slug = f"{parent_slug}-{len(sub_albums)+1:02d}"
+        sub_dest = dest_dir / sub_slug
+        sub_dest.mkdir(parents=True, exist_ok=True)
+        sub_photos = []
+        sub_files = sorted(f for f in sub_dir.iterdir() if f.is_file() and not f.name.startswith(".") and f.suffix.lower() in exts)
+        for sidx, sf in enumerate(sub_files, start=1):
+            new_name = safe_fn(sf.name, sidx, sf.suffix)
+            shutil.copy2(sf, sub_dest / new_name)
+            sub_photos.append({
+                "id": f"{sub_slug}-{sidx:02d}",
+                "filename": sf.name,
+                "src": f"/images/outings/{parent_slug}/{sub_slug}/{new_name}",
+                "caption": sf.stem,
+            })
+        if sub_photos:
+            sub_albums.append({
+                "id": sub_slug,
+                "title": sub_dir.name,
+                "cover": sub_photos[0]["src"],
+                "photoCount": len(sub_photos),
+                "photos": sub_photos,
+            })
+    return sub_albums
+
+
 def _apply_live_ai_patch(payload):
     from datetime import datetime, timezone, timedelta
     import glob, os
@@ -75,6 +104,20 @@ LEARNING_PDF_OUT = PUBLIC_DIR / "content" / "learning" / "pdfs"
 LEARNING_MD_OUT = PUBLIC_DIR / "content" / "learning" / "articles"
 
 OUTINGS_META = {
+    "2026 北京": {
+        "slug": "2026-beijing",
+        "date": "2026-10",
+        "region": "中國・華北",
+        "summary": "2026 北京歷史人文與城市漫遊攝影紀錄。",
+        "tags": ["2026", "北京", "旅遊紀錄"],
+    },
+    "2026 江南深秋行旅": {
+        "slug": "2026-jiangnan",
+        "date": "2026-11",
+        "region": "中國・華東",
+        "summary": "上海、寧波、杭州與紹興、蘇州四城深秋行旅紀錄。",
+        "tags": ["2026", "江南", "上海", "寧波", "杭州", "蘇州"],
+    },
     "北京": {
         "slug": "beijing",
         "date": "2026-10",
@@ -163,7 +206,7 @@ def sync_outings():
             meta = OUTINGS_META.get(
                 loc_name,
                 {
-                    "slug": re.sub(r"[^a-z0-9]+", "-", loc_name.lower()).strip("-") or "album",
+                    "slug": f"{re.sub(r'[^a-z0-9]+', '-', loc_name.lower()).strip('-') or 'album'}-{abs(hash(loc_name)) % 10000:04d}",
                     "date": "2026-11",
                     "region": "精選紀錄",
                     "summary": f"{loc_name} 旅遊與生活攝影紀錄。",
@@ -196,8 +239,10 @@ def sync_outings():
                     }
                 )
 
+            sub_albums = _scan_sub_albums(loc_dir, slug, dest_dir, safe_filename)
             albums.append(
                 {
+                    "subAlbums": sub_albums,
                     "id": slug,
                     "location": loc_name,
                     "region": meta["region"],
