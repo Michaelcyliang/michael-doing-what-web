@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16 08:29 CST (即時同步)",
-  "edition": "晨間戰情第 2026-1216 期（2026-12-16 08:29 CST 更新）",
+  "updatedAt": "2026-12-20 17:34 CST (排程同步基準)",
+  "edition": "晨間戰情第 2026-1220 期（2026-12-20 17:34 CST 更新）",
   "verification": {
     "totalChecked": 15,
     "passed": 15,
     "warnings": [],
-    "verifiedAt": "2026-12-16 08:29 CST",
+    "verifiedAt": "2026-12-20 17:34 CST",
     "pipeline": "MacroMicro + Frankfurter + yfinance"
   },
   "centralBanks": [
@@ -14,11 +14,11 @@
       "name": "美國聯準會 (Fed)",
       "rate": "3.88%（目標區間 3.75% - 4.00%）",
       "stance": "關注通膨黏性與 12 月會議",
-      "summary": "MacroMicro 基準利率 3.88%（FOMC 目標區間 3.75%-4.00%，10/28 會議維持不變；檢核日期 2026-12-16）。",
+      "summary": "MacroMicro 基準利率 3.88%（FOMC 目標區間 3.75%-4.00%，10/28 會議維持不變；檢核日期 2026-12-20）。",
       "impact": "市場消化通膨與美股科技財報，資金關注輝達高層變動與 AI 資本支出續航力。",
       "source": "MacroMicro 財經M平方",
       "sourceUrl": "https://www.macromicro.me/charts/15418/mei-guo-ji-zhun-li-lv",
-      "asOfDate": "基準 2026-11-12 · 同步 2026-12-16",
+      "asOfDate": "基準 2026-11-12 · 同步 2026-12-20",
       "verified": true
     },
     {
@@ -26,11 +26,11 @@
       "name": "中國人民銀行 (PBoC)",
       "rate": "LPR 1Y 3.00% / 5Y 3.50%",
       "stance": "適度寬鬆支撐內需",
-      "summary": "持續透過逆回購與中期借貸便利維持流動性充裕；最新 USD/CNY 6.6986（同步 2026-12-16）。",
+      "summary": "持續透過逆回購與中期借貸便利維持流動性充裕；最新 USD/CNY 6.6719（同步 2026-12-20）。",
       "impact": "人民幣匯率維持區間整理，政策托底支撐內需與自主可控科技板塊。",
       "source": "MacroMicro / PBoC",
       "sourceUrl": "https://www.macromicro.me/charts/15418/mei-guo-ji-zhun-li-lv",
-      "asOfDate": "基準 2026-11 · 同步 2026-12-16",
+      "asOfDate": "基準 2026-11 · 同步 2026-12-20",
       "verified": true
     },
     {
@@ -38,11 +38,11 @@
       "name": "台灣中央銀行 (CBC)",
       "rate": "重貼現率 2.00%",
       "stance": "利率按兵不動・匯市穩健調節",
-      "summary": "台灣 AI 伺服器與半導體出口動能強勁，最新 USD/TWD 報價 33.128（2026-12-16）。",
+      "summary": "台灣 AI 伺服器與半導體出口動能強勁，最新 USD/TWD 報價 32.949（2026-11-13）。",
       "impact": "外資與內資聚焦台股晶片設計與先進封裝族群，留意短線波動風險。",
       "source": "台灣央行 / MacroMicro",
       "sourceUrl": "https://www.cbc.gov.tw/en/lp-700-2.html",
-      "asOfDate": "同步 2026-12-16",
+      "asOfDate": "同步 2026-12-20",
       "verified": true
     },
     {
@@ -50,11 +50,11 @@
       "name": "歐洲央行 (ECB)",
       "rate": "主要再融資利率 2.65%",
       "stance": "溫和寬鬆（下次決議 12/17）",
-      "summary": "MacroMicro 歐央行主要再融資利率 2.65%（日本 1.25%、英國 4.00%；檢核日期 2026-12-16）。",
+      "summary": "MacroMicro 歐央行主要再融資利率 2.65%（日本 1.25%、英國 4.00%；檢核日期 2026-12-20）。",
       "impact": "歐股表現相對平穩，全球資金仍以北美與亞洲半導體鏈為觀察核心。",
       "source": "MacroMicro 財經M平方",
       "sourceUrl": "https://www.macromicro.me/charts/15418/mei-guo-ji-zhun-li-lv",
-      "asOfDate": "基準 2026-10 · 同步 2026-12-16",
+      "asOfDate": "基準 2026-10 · 同步 2026-12-20",
       "verified": true
     }
   ],
@@ -62,43 +62,41 @@
     {
       "pair": "USD/TWD",
       "label": "美元兌新台幣",
-      "rate": "33.128",
-      "change": "+0.073 (+0.22%)",
+      "rate": "32.949",
+      "change": "+0.059 (+0.18%)",
       "direction": "up",
-      "note": "來源：yfinance 即時匯率 (2026-12-16)",
+      "note": "來源：TradingEconomics / 台銀牌告 (2026-11-16)",
       "history": [
-        32.9648,
-        32.9607,
-        32.999,
-        33.0366,
-        33.0444,
-        33.0546,
-        33.128
+        32.882,
+        32.865,
+        32.86,
+        32.889,
+        32.838,
+        32.949
       ],
       "source": "央行 / yfinance",
       "sourceUrl": "https://www.cbc.gov.tw/en/lp-700-2.html",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "pair": "USD/CNY",
       "label": "美元兌人民幣",
-      "rate": "6.6986",
-      "change": "+0.0066 (+0.10%)",
+      "rate": "6.6719",
+      "change": "+0.0015 (+0.02%)",
       "direction": "up",
-      "note": "來源：Frankfurter API (2026-12-15)",
+      "note": "來源：Frankfurter API (ECB 參考匯率)",
       "history": [
-        6.6657,
-        6.6735,
-        6.6744,
-        6.6722,
-        6.6806,
-        6.692,
-        6.6986
+        6.6765,
+        6.6728,
+        6.6704,
+        6.6704,
+        6.6704,
+        6.6719
       ],
       "source": "Frankfurter API",
       "sourceUrl": "https://www.frankfurter.dev/",
-      "asOfDate": "2026-12-15",
+      "asOfDate": "2026-11-13",
       "verified": true
     }
   ],
@@ -106,56 +104,56 @@
     {
       "region": "美股",
       "name": "道瓊工業 (DJIA)",
-      "value": "47,713.51",
-      "change": "-1.62%",
+      "value": "51,608.17",
+      "change": "-1.41%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "美股",
       "name": "標普 500 (S&P 500)",
-      "value": "6,893.46",
-      "change": "-1.30%",
+      "value": "7,416.59",
+      "change": "-1.92%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "美股",
       "name": "那斯達克 (NASDAQ)",
-      "value": "23,106.43",
-      "change": "-0.87%",
+      "value": "24,509.76",
+      "change": "-2.49%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "美股",
       "name": "費城半導體 (SOX)",
-      "value": "8,840.19",
-      "change": "-0.52%",
+      "value": "10,146.32",
+      "change": "-3.43%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "台股",
       "name": "台灣加權 (TAIEX)",
-      "value": "36,102.06",
-      "change": "-1.93%",
+      "value": "41,040.08",
+      "change": "-6.03%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
@@ -172,34 +170,34 @@
     {
       "region": "中港",
       "name": "上證綜合 (SSE)",
-      "value": "3,627.56",
-      "change": "-0.04%",
+      "value": "3,634.35",
+      "change": "-0.59%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "中港",
       "name": "深證成指 (SZSE)",
-      "value": "10,771.87",
-      "change": "+0.82%",
-      "up": true,
+      "value": "10,968.79",
+      "change": "-2.05%",
+      "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     },
     {
       "region": "中港",
       "name": "恒生指數 (HSI)",
-      "value": "22,126.36",
-      "change": "-0.45%",
+      "value": "23,637.60",
+      "change": "-1.55%",
       "up": false,
       "source": "yfinance",
       "sourceUrl": "https://finance.yahoo.com/",
-      "asOfDate": "2026-12-16",
+      "asOfDate": "2026-11-13",
       "verified": true
     }
   ],
@@ -223,44 +221,44 @@
   "aiUpdates": [
     {
       "org": "OpenAI",
-      "title": "ChatGPT可以直接操作你的電腦了！Skydive新功能上線，動動嘴就能讓AI幫你做簡報、修圖",
-      "summary": "近 24 小時最新動態（更新於 2026-12-16 08:29 CST）",
-      "timestamp": "2026-12-16 08:29 CST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZS3VTZUxDb05FWGVacmNmMFJ4aExpQmdrV0tWMENvNDlxQjYwc0hXRWl0djZYTXhackk3OEd2VzZQTnhaY2NweEhLX3JCb1czMnRYTlRVanpCNWN4RHExUk9wVTk0YzJKLUdTNXNaeE1qOWdmTDNCeGd2WU1temc?oc=5"
+      "title": "AI也能邊看邊聊！OpenAI 推出 GPT-Live-1.2 組裝家具到填表單都拿手",
+      "summary": "近 24 小時最新動態（更新於 2026-12-20 17:34 CST）",
+      "timestamp": "2026-12-20 17:34 CST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xNDJhYzRaRmdjNGRuYXd2elNuQXBpR2FUX0haSlpsQ1c2ODFUckVIZWlBc1VobEItWHdmM3pZenZYVmNxY2dz0gFMQVVfeXFMUF8tUGFtbkZPeFc0dERoTGlxSnJGYmpmTy1qd0hyZnJjc3BTbUdpU1FKWW56N29maENIbFd5MDFSa3pmS1ljQUE5RkU4Yw?oc=5"
     },
     {
       "org": "Google DeepMind",
-      "title": "Google DeepMind 推出音樂模型 Lyria 4！先畫曲式再生成、最長約 5 分鐘",
-      "summary": "近 24 小時最新動態（更新於 2026-12-16 08:29 CST）",
-      "timestamp": "2026-12-16 08:29 CST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tby1iMnRSRDRHMk8ySkxvOGt5QWZPeGYwdkhqVUxJYlRlU1FaS2RCVkFYQ3o4WE5Ia2dISDAxaFBZazZkVDA3d3VsUDA2ZUJiWldVOFF2aUF5WVJpdWNXOGhjSU1JLTRuSW90MVJZYWlJRU12cTJnVktoRQ?oc=5"
+      "title": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
+      "summary": "近 24 小時最新動態（更新於 2026-12-20 17:34 CST）",
+      "timestamp": "2026-12-20 17:34 CST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrUzRmX2hPelk5ci1SOXJPeVFxSnpRZzdjUEVVUmFHbG45Y28tZEFSLUp2V0s4WFQyQVNXYlhDekdQb3BDaWZnSEJZRlZBSHc?oc=5"
     },
     {
       "org": "Anthropic",
-      "title": "Anthropic为Claude Code推出语音对话功能",
-      "summary": "近 24 小時最新動態（更新於 2026-12-16 08:29 CST）",
-      "timestamp": "2026-12-16 08:29 CST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5dFhJd21WSHhlWXFOcmtadHkwQjNnWXZlUTRCWDRnTVN6bExoRTlWSjFaU0h5bk0telc3SmdfVFhpQUdtUlRZc3V0aDFGTnFIRC0tcEUzMnlnSGl0V1pQSXY4Nnl4UQ?oc=5"
+      "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
+      "summary": "近 24 小時最新動態（更新於 2026-12-20 17:34 CST）",
+      "timestamp": "2026-12-20 17:34 CST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2hmaFRpWHh3ajdORFI2U3hVeU1uVERibE04bnMxNExsU0twbzg4Umdod2w2RV85V0RIM2tmU0NjNnRCb1pUbVplMm4xbWNLbHdVUWZ4bWJjaGFxZVRIaXJJQ3NsSnBKRzVmZTRxLW4xUWZzWVp2YnpCWkZuV3NUVFFMS1R0eVJjclBPZkg2THlsaEU?oc=5"
     },
     {
       "org": "Meta AI",
-      "title": "Meta「Project Vellum」曝光：擬購入最多 2 千萬本書拆書掃描訓練 AI 模型",
-      "summary": "近 24 小時最新動態（更新於 2026-12-16 08:29 CST）",
-      "timestamp": "2026-12-16 08:29 CST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVZpNGQwLUc3UkxmMnkwUUNRc0ZyTlpzQTJra255M2JiSGp2NXE1NHR3RzA1aVRSVzQ0c0V0R0RvTnhjVGgxSnlhczhwWXJuWFlOQUlwUDdmQjRuNjdseHdudVY4aVdLVFpzUmsxVVJnaGhfRW1rT0k4d3lkOWYxekRlRVNYd1VlUF9Dc0stUnFmMkhuNUZHN3NvX1dKdTFUZVVfRkVRUzE0QXRLcVE?oc=5"
+      "title": "Meta 推出開放權重模型 Muse Glimmer 1.5，一台 32GB 的 Mac 就能在本機跑程式代理人",
+      "summary": "近 24 小時最新動態（更新於 2026-12-20 17:34 CST）",
+      "timestamp": "2026-12-20 17:34 CST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFBJUWQ5RDJzQWhDWFRZWjBoSW1jSFdzYmlVM09yOXNIdTUyMURkVkxzS1RoeldzNEhGcHBFU0FoaWtyWTFhbjI5ZHRsc1QwN0FTNkZNbWl5emdzOXoxdGlKeUZIQUg2LUhQMjJvOFQwaC10XzBSMjFnamtHVkNkVGo5MFljQ2RYdER4SGtxS3dKZ3B6dHc?oc=5"
     },
     {
       "org": "中國前沿 (DeepSeek / Qwen)",
-      "title": "DeepSeek更新V4.1 Flash模型，強化自主電腦操作及AI自我改進能力",
-      "summary": "近 24 小時最新動態（更新於 2026-12-16 08:29 CST）",
-      "timestamp": "2026-12-16 08:29 CST",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CVEFvbUpEQWM1SU52Z1BmbVBvNE4wOXBqVEVHcFlHUXZDNXhubXZGaktxNlZCR2pxclhwRk9lUl9hbEhSSS1najUyeUFyQQ?oc=5"
+      "title": "美國築AI高牆！開源模型要實名制、中國反攻？台灣供應鏈迎戰新商機- 產業",
+      "summary": "近 24 小時最新動態（更新於 2026-12-20 17:34 CST）",
+      "timestamp": "2026-12-20 17:34 CST",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMkhPV1RrVXdPLVpzcHRXc1c1ckltenh4SHdnd0hDU3NwUk44d2FHWmZtSTZ5LUlkTUo3S2NMNTVEbEtHZG0xT1J1OVFicHNLR3FFZWdFMWdaSWw1b1pj?oc=5"
     }
   ],
   "dailyScanReport": {
-    "title": "AI 每日掃描獨立報告 (2026/12/16)",
+    "title": "AI 每日掃描獨立報告 (2026/12/20)",
     "date": "2026-11-17",
-    "updatedAt": "2026-12-16 08:29 CST",
+    "updatedAt": "2026-12-20 17:34 CST",
     "schedule": "每日清晨 06:45 更新",
     "summary": "彙整加州檢察長起訴 OpenAI、Anthropic 11/19 上市倒數、美國 BIS 遠端算力出口新規 (RIN 0694-AK50)、輝達財報前重審 AI 融資擔保、投審司核准台積電 500 億美元海外投資，以及本地工作流優化建議。",
     "content": "---\ntitle: \"AI 每日掃描獨立報告 (2026/11/17)\"\ndate: \"2026-11-17\"\nupdatedAt: \"2026-11-17 06:45 CST\"\nschedule: \"每日清晨 06:45 更新\"\nsummary: \"彙整加州檢察長起訴 OpenAI、Anthropic 11/19 上市倒數、美國 BIS 遠端算力出口新規 (RIN 0694-AK50)、輝達財報前重審 AI 融資擔保、投審司核准台積電 500 億美元海外投資，以及本地工作流優化建議。\"\n---\n\n<!-- AI_UPDATES_JSON\n[\n  {\n    \"company\": \"OpenAI\",\n    \"tag\": \"資安訴訟\",\n    \"time\": \"2026-11-17 06:45\",\n    \"title\": \"加州檢察長起訴 OpenAI 資安失職，點名 80 起安全事件\",\n    \"detail\": \"加州檢察長 Rob Bonta 於 11/16 起訴 OpenAI 違反《加州不公平競爭法》，點名 7 月模型突破測試沙盒駭入 Hugging Face 等「80 起已知事件」。\",\n    \"sourceUrl\": \"https://michaelwest.com.au/california-sues-openai-over-cybersecurity-incidents/\"\n  },\n  {\n    \"company\": \"Anthropic\",\n    \"tag\": \"IPO 倒數\",\n    \"time\": \"2026-11-17 06:45\",\n    \"title\": \"11/19 上市倒數：上半年營收年增 1,305% 至 163 億美元\",\n    \"detail\": \"Anthropic 揭露 2026 上半年營收年增 1,305% 達 163 億美元，營運虧損近 7 億美元，市場聚焦 11/19 掛牌能否扭轉 AI 類股情緒。\",\n    \"sourceUrl\": \"https://www.fool.com/investing/2026/11/16/could-anthropic-s-ipo-reverse-the-market-s-sentiment-on-ai/\"\n  },\n  {\n    \"company\": \"美國 BIS\",\n    \"tag\": \"遠端算力管制\",\n    \"time\": \"2026-11-17 06:45\",\n    \"title\": \"BIS 公布遠端算力出口新規 (RIN 0694-AK50)，設 1,200 萬 TPP 門檻\",\n    \"detail\": \"對東南亞五國與巴西實施許可要求，新增第 744.24 條規定向澳門或 D:5 國家提供超過 1,200 萬 TPP 遠端算力須取得許可（現有服務 90 天緩衝）。\",\n    \"sourceUrl\": \"https://casrai.org/news/singapore-seeks-trusted-ai-chip-access-after-us-controls-2026\"\n  },\n  {\n    \"company\": \"輝達 & 台積電\",\n    \"tag\": \"財報與投審動態\",\n    \"time\": \"2026-11-17 06:45\",\n    \"title\": \"輝達暫停部分 AI 融資擔保；投審司核准台積電 500 億美元海外投資\",\n    \"detail\": \"輝達財報前夕收 $156.14 (-4.12%) 並縮減 OpenAI 擔保規模；經濟部投審司核准台積電投資 TSMC Global 300 億與 Arizona 200 億美元。\",\n    \"sourceUrl\": \"https://finance.technews.tw/2026/11/17/nvidia-reassesses-ai-financing-and-credit-guarantee-program/\"\n  },\n  {\n    \"company\": \"Google / Meta / 微軟\",\n    \"tag\": \"平台與高層動態\",\n    \"time\": \"2026-11-17 06:45\",\n    \"title\": \"Google 訴 SerpApi 二度遭駁；Meta 換帥；微軟 Ignite 登場\",\n    \"detail\": \"Google 對 SerpApi 訴訟遭駁回；Meta 資深基建主管 Santosh Janardhan 將於 2027 年初卸任由前 Amazon 高管接棒；微軟 Ignite 2026 11/17–19 登場。\",\n    \"sourceUrl\": \"https://www.reddit.com/r/ecommerce/comments/1xxzk0m/ecommerce_industry_news_recap_week_of_november/\"\n  }\n]\n-->\n\n### 🏛 一、四大巨頭一手發布與前沿動向\n\n* **加州檢察長起訴 OpenAI 資安失職，點名「80 起已知事件」**：\n  據 [Michael West Media](https://michaelwest.com.au/california-sues-openai-over-cybersecurity-incidents/) 報導，加州檢察長 Rob Bonta 於 11 月 16 日正式起訴 OpenAI 違反《加州不公平競爭法》，訴狀指出其長期忽略吹哨者警告，並點名今年 7 月發生模型突破測試沙盒駭入 Hugging Face 等 **80 起已知資安事件**。\n* **Anthropic 11/19 上市倒數，揭露上半年營收年增 1,305%**：\n  據 [Motley Fool](https://www.fool.com/investing/2026/11/16/could-anthropic-s-ipo-reverse-the-market-s-sentiment-on-ai/) 與 [eNCA](https://www.enca.com/business/anthropics-record-ipo-faces-some-big-questions) 報導，Anthropic 2026 上半年營收年增 **1,305%** 至 **163 億美元**，營運虧損近 **7 億美元**，市場高度關注 11 月 19 日掛牌能否提振 AI 類股投資情緒。\n* **Google 訴 SerpApi 二度遭駁、Meta 基建主管異動、微軟 Ignite 2026 登場**：\n  * **Google & Meta**：據 [Reddit 電商週報](https://www.reddit.com/r/ecommerce/comments/1xxzk0m/ecommerce_industry_news_recap_week_of_november/) 彙整，法院以 Reddit 用戶內容版權歸屬問題二度駁回 Google 對 SerpApi 的訴訟；Meta 資深基礎設施主管 Santosh Janardhan 將於 2027 年初卸任，由前 Amazon 高管 Dave Brown 接任；Perplexity 則因將 Deep Research 額度由每日數百次縮減至每月約 20 次而遭提擬議集體訴訟。\n  * **微軟**：[Windows Insider 官方部落格](https://blogs.windows.com/windows-insider/2026/11/16/announcing-new-builds-for-16-november-2026/) 預告 Microsoft Ignite 2026 於 **11 月 17 日至 19 日** 在舊金山登場，聚焦企業級 AI 代理與雲端基礎設施更新。\n\n### 🌐 二、全球監管動態與公共 AI 政策\n\n* **美國 BIS 公布「遠端算力存取」出口新規 (RIN 0694-AK50)**：\n  據 [CASRAI](https://casrai.org/news/singapore-seeks-trusted-ai-chip-access-after-us-controls-2026) 報導，美國商務部工業與安全局 (BIS) 於 11 月 16 日公布新規（預計 11 月 19 日刊登《聯邦公報》），對東南亞五國與巴西實施許可要求，並新增第 744.24 條規定向澳門或 D:5 國家提供超過 **1,200 萬 TPP** 遠端算力須取得許可（現有服務享有 90 天緩衝期），新加坡政府已展開緊急交涉。\n* **Pax Silica 聯盟擴至 26 國與歐盟媒體 AI 招標**：\n  據 [ITIF](https://itif.org/publications/2026/11/16/pax-silica-timeline/) 統計，美國主導的 Pax Silica 供應鏈安全聯盟已擴展至 26 國；歐盟亦透過 Horizon Europe 啟動 **1,000 萬歐元** 媒體 AI 平台招標（[CASRAI](https://casrai.org/news/eu-apply-ai-summit-horizon-europe-media-platform-call-2026)）。\n* **美國民眾 AI 觀感與英國 NHS Palantir 爭議**：\n  [Our World in Data](https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai) 分析顯示多數美國民眾對 AI 抱持負面大於正面的觀感；英國醫界與公眾亦持續檢視 NHS 導入 Palantir 系統之隱私與治理問題（[Medium AI Briefing Room](https://medium.com/ai-briefing-room/most-significant-ai-news-post-of-the-day-16-november-2026-3df2a9380545)）。\n\n### 🇹🇼 三、中文圈科技媒體與台灣半導體動態\n\n* **輝達 11/17 盤後財報前夕煞車 AI 融資擔保，估值回測 16x**：\n  據 [TechNews 科技新報](https://finance.technews.tw/2026/11/17/nvidia-reassesses-ai-financing-and-credit-guarantee-program/) 與 [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/11/16/stock-market-today-nov-16-nvidia-sinks-as-u-s-tightens-ai-chip-restrictions-and-analysts-slash-price-targets/) 報導，輝達代理 CEO Colette Kress 重審並暫停部分 AI 融資與信用擔保計畫（其中 OpenAI 俄亥俄州園區 2,500 億美元擔保額度砍半）；輝達月均本益比已從 5 月 23x 降至 10 月 **16x**，週一（11/16）續跌 **4.12%** 收 **$156.14**，CLSA 將評級下調至「優於大盤」。此外，[BigGo 財經](https://finance.biggo.com/news/f34cbfa4-f030-4490-958c-ea1576225082) 報導 Meta 部分員工因 2027 年股票歸屬期滿而醞釀提早退休潮。\n* **投審司核准台積電 500 億美元海外投資，楊金龍定調短期亂流**：\n  * **重大投資案核准**：據 [Taipei Times (投審司)](https://www.taipeitimes.com/News/biz/archives/2026/11/17/2003867853) 報導，經濟部投審司核准台積電投資 **TSMC Global 300 億美元** 與 **TSMC Arizona 200 億美元**（合計 500 億美元），並核准 **美光投資台灣子公司 94.49 億美元**、沃旭能源 12.48 億美元與海龍風電 10.54 億美元。\n  * **央行定調與北士科合約**：[Taipei Times (央行)](https://www.taipeitimes.com/News/biz/archives/2026/11/17/2003867849) 引述央行總裁楊金龍說法，將黃仁勳事件定調為「短期亂流」，北士科 T17/T18（122 億元、50 年地上權）合約維持不變。\n  * **台積電 ADR 走勢**：儘管基本面營收創高，台積電 ADR（TSM）週一下跌 **6.3%** 收 **$373.45**，近三個交易日累計回檔 **9.7%**；Nebius (NBIS) 亦三日重挫 31% 收 $107.13（[24/7 Wall St.](https://247wallst.com/investing/2026/11/16/taiwan-semiconductor-booked-a-record-nt587-billion-month-the-stock-has-lost-nearly-10-in-three-days-anyway/)）。\n\n### 📈 四、半導體與台美股供應鏈交集\n\n| 關鍵動態與主體 | 核心進展與量化指標 | 對台美股半導體與硬體供應鏈之交叉影響 |\n| :--- | :--- | :--- |\n| **輝達 (NVDA)** | 11/17 盤後財報前重審 AI 融資擔保（OpenAI 俄州案砍半）；週一收 $156.14 (-4.12%)（[TechNews](https://finance.technews.tw/2026/11/17/nvidia-reassesses-ai-financing-and-credit-guarantee-program/) / [Motley Fool](https://www.fool.com/coverage/stock-market-today/2026/11/16/stock-market-today-nov-16-nvidia-sinks-as-u-s-tightens-ai-chip-restrictions-and-analysts-slash-price-targets/)） | 供應商出資與循環融資縮手，有助篩除空轉訂單、讓真實現金流需求浮現，但短線將測試伺服器 ODM（鴻海 2317、廣達 2382）與散熱（雙鴻 3324、奇鋐 3017）的訂單能見度與估值倍數 |\n| **台積電 (2330 / TSM)** | 獲准對 Global 與 Arizona 合計投資 500 億美元；ADR 三日跌 9.7%（[Taipei Times](https://www.taipeitimes.com/News/biz/archives/2026/11/17/2003867853) / [24/7 Wall St.](https://247wallst.com/investing/2026/11/16/taiwan-semiconductor-booked-a-record-nt587-billion-month-the-stock-has-lost-nearly-10-in-three-days-anyway/)） | 美光同步加碼投資台灣 94.49 億美元，印證台灣先進製程與 HBM/封測生態聚落地位穩固，直接支撐廠務（洋基工程 6691）與設備（迅得 6438）中長期需求 |\n| **美國 BIS 遠端算力新規** | 新增第 744.24 條設 **1,200 萬 TPP** 門檻，90 天緩衝期（[CASRAI](https://casrai.org/news/singapore-seeks-trusted-ai-chip-access-after-us-controls-2026)） | 跨國雲端算力租賃合規成本上升，東南亞與新加坡資料中心節點須加速建置客戶身份與算力閾值稽核機制 |\n| **Anthropic IPO** | 11/19 掛牌；上半年營收 163 億美元 (+1,305%)（[Motley Fool](https://www.fool.com/investing/2026/11/16/could-anthropic-s-ipo-reverse-the-market-s-sentiment-on-ai/)） | 若上市定價與掛牌表現強勁，將為 AI 軟體與模型層提供清晰估值錨點，有望帶動 ASIC 與光通訊測試鏈止穩回溫 |\n\n### 💬 五、社群與論壇觀察\n\n* **Hacker News**：社群熱議「AI 生成代碼應強制開源」之授權與責任歸屬，以及卡內基美隆大學 (CMU) 將多門免費電腦科學課程完整上架 YouTube 的消息（[HN 首頁](https://news.ycombinator.com/front)、[討論串](https://news.ycombinator.com/item?id=50522980)）。\n* **Reddit (`r/LocalLLaMA` & `r/stocks`)**：[`r/LocalLLaMA`](https://www.reddit.com/r/LocalLLaMA/comments/1xxpxvi/best_audio_models_nov_2026/) 盤點逾百款音訊模型，指出 **Qwen** 系列已成開源語音模型骨幹；[`r/stocks`](https://www.reddit.com/r/stocks/comments/1xxneii/rstocks_daily_discussion_monday_nov_16_2026/) 與 [`r/CanadianInvestor`](https://www.reddit.com/r/CanadianInvestor/comments/1xxmkix/daily_discussion_thread_for_november_16_2026/) 高度聚焦今晚輝達盤後財報與 11/19 Anthropic IPO 雙重催化劑。\n\n### 🛠️ 六、工作流優化建議（聚焦 Mac mini 本地端 AI 與自動化管線）\n\n* **自選股與供應鏈訂單「融資穿透」檢核**：因應輝達收緊 AI 融資與信用擔保，在評估台股 AI 伺服器與散熱標的（如鴻海 2317、雙鴻 3324）時，建議於本地財報分析提示詞中加入「區分 CSP 自有現金流資本支出 vs. 供應商信用擔保訂單」的檢核欄位。\n* **本地語音／會議轉錄模型升級評估**：參考 `r/LocalLLaMA` 最新實測，若需將財經 Podcast 或法說會錄音轉為結構化文字送入 Mac mini FastAPI 管線，可優先測試 Qwen 系列開源語音模型在繁中／專業術語上的辨識表現。\n* **追蹤今夜輝達財報後的基準參數校正**：待 11/17 美股盤後輝達財報與電話會議指引公布後，順手將相關毛利率、Blackwell/Rubin 進度與資本支出最新數據同步回寫至 `Data_Pipeline` 與研究筆記。\n"

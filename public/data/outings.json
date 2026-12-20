@@ -2,6 +2,164 @@
   "updatedAt": "2026-11-12",
   "albums": [
     {
+      "id": "2026",
+      "location": "2026 北京",
+      "region": "精選紀錄",
+      "date": "2026-11",
+      "summary": "2026 北京 旅遊與生活攝影紀錄。",
+      "tags": [
+        "生活紀錄"
+      ],
+      "cover": "/images/outings/2026/01_IMG_7440.jpeg",
+      "count": 24,
+      "photos": [
+        {
+          "id": "2026-01",
+          "filename": "IMG_7440.jpeg",
+          "src": "/images/outings/2026/01_IMG_7440.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #01"
+        },
+        {
+          "id": "2026-02",
+          "filename": "IMG_7444.jpeg",
+          "src": "/images/outings/2026/02_IMG_7444.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #02"
+        },
+        {
+          "id": "2026-03",
+          "filename": "IMG_7455.jpeg",
+          "src": "/images/outings/2026/03_IMG_7455.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #03"
+        },
+        {
+          "id": "2026-04",
+          "filename": "IMG_7472.jpeg",
+          "src": "/images/outings/2026/04_IMG_7472.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #04"
+        },
+        {
+          "id": "2026-05",
+          "filename": "IMG_7480.jpeg",
+          "src": "/images/outings/2026/05_IMG_7480.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #05"
+        },
+        {
+          "id": "2026-06",
+          "filename": "IMG_7492.jpeg",
+          "src": "/images/outings/2026/06_IMG_7492.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #06"
+        },
+        {
+          "id": "2026-07",
+          "filename": "IMG_7494.jpeg",
+          "src": "/images/outings/2026/07_IMG_7494.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #07"
+        },
+        {
+          "id": "2026-08",
+          "filename": "IMG_7604.jpeg",
+          "src": "/images/outings/2026/08_IMG_7604.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #08"
+        },
+        {
+          "id": "2026-09",
+          "filename": "IMG_7617.jpeg",
+          "src": "/images/outings/2026/09_IMG_7617.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #09"
+        },
+        {
+          "id": "2026-10",
+          "filename": "IMG_7637.jpeg",
+          "src": "/images/outings/2026/10_IMG_7637.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #10"
+        },
+        {
+          "id": "2026-11",
+          "filename": "IMG_7655.jpeg",
+          "src": "/images/outings/2026/11_IMG_7655.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #11"
+        },
+        {
+          "id": "2026-12",
+          "filename": "IMG_7717.jpeg",
+          "src": "/images/outings/2026/12_IMG_7717.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #12"
+        },
+        {
+          "id": "2026-13",
+          "filename": "IMG_7836.jpeg",
+          "src": "/images/outings/2026/13_IMG_7836.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #13"
+        },
+        {
+          "id": "2026-14",
+          "filename": "IMG_7869.jpeg",
+          "src": "/images/outings/2026/14_IMG_7869.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #14"
+        },
+        {
+          "id": "2026-15",
+          "filename": "IMG_7984.jpeg",
+          "src": "/images/outings/2026/15_IMG_7984.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #15"
+        },
+        {
+          "id": "2026-16",
+          "filename": "IMG_8127.jpeg",
+          "src": "/images/outings/2026/16_IMG_8127.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #16"
+        },
+        {
+          "id": "2026-17",
+          "filename": "IMG_8142.jpeg",
+          "src": "/images/outings/2026/17_IMG_8142.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #17"
+        },
+        {
+          "id": "2026-18",
+          "filename": "IMG_8183.jpeg",
+          "src": "/images/outings/2026/18_IMG_8183.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #18"
+        },
+        {
+          "id": "2026-19",
+          "filename": "IMG_8191.jpeg",
+          "src": "/images/outings/2026/19_IMG_8191.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #19"
+        },
+        {
+          "id": "2026-20",
+          "filename": "IMG_8198.jpeg",
+          "src": "/images/outings/2026/20_IMG_8198.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #20"
+        },
+        {
+          "id": "2026-21",
+          "filename": "IMG_8219.jpeg",
+          "src": "/images/outings/2026/21_IMG_8219.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #21"
+        },
+        {
+          "id": "2026-22",
+          "filename": "IMG_8234.jpeg",
+          "src": "/images/outings/2026/22_IMG_8234.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #22"
+        },
+        {
+          "id": "2026-23",
+          "filename": "IMG_8343.jpeg",
+          "src": "/images/outings/2026/23_IMG_8343.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #23"
+        },
+        {
+          "id": "2026-24",
+          "filename": "IMG_8363.jpeg",
+          "src": "/images/outings/2026/24_IMG_8363.jpeg",
+          "caption": "2026 北京 · 影像紀錄 #24"
+        }
+      ]
+    },
+    {
       "id": "daxi",
       "location": "大溪",
       "region": "台灣桃園",
@@ -100,6 +258,26 @@
       ]
     },
     {
+      "id": "2026",
+      "location": "2026 江南深秋行旅",
+      "region": "精選紀錄",
+      "date": "2026-11",
+      "summary": "2026 江南深秋行旅 旅遊與生活攝影紀錄。",
+      "tags": [
+        "生活紀錄"
+      ],
+      "cover": "/images/outings/2026/01_2026.png",
+      "count": 1,
+      "photos": [
+        {
+          "id": "2026-01",
+          "filename": "2026 江南深秋行旅.png",
+          "src": "/images/outings/2026/01_2026.png",
+          "caption": "2026 江南深秋行旅 · 影像紀錄 #01"
+        }
+      ]
+    },
+    {
       "id": "taipei-xinyi",
       "location": "台北信義區",
       "region": "台灣台北",
@@ -117,166 +295,6 @@
           "filename": "IMG_7293.jpeg",
           "src": "/images/outings/taipei-xinyi/01_IMG_7293.jpeg",
           "caption": "台北信義區 · 影像紀錄 #01"
-        }
-      ]
-    },
-    {
-      "id": "beijing",
-      "location": "北京",
-      "region": "中國大陸",
-      "date": "2026-10",
-      "summary": "秋季北京文化與城市漫遊紀錄，涵蓋古建中軸線、胡同光影與秋日銀杏街景。",
-      "tags": [
-        "文化古蹟",
-        "城市攝影",
-        "秋季旅行"
-      ],
-      "cover": "/images/outings/beijing/01_IMG_7440.jpeg",
-      "count": 24,
-      "photos": [
-        {
-          "id": "beijing-01",
-          "filename": "IMG_7440.jpeg",
-          "src": "/images/outings/beijing/01_IMG_7440.jpeg",
-          "caption": "北京 · 影像紀錄 #01"
-        },
-        {
-          "id": "beijing-02",
-          "filename": "IMG_7444.jpeg",
-          "src": "/images/outings/beijing/02_IMG_7444.jpeg",
-          "caption": "北京 · 影像紀錄 #02"
-        },
-        {
-          "id": "beijing-03",
-          "filename": "IMG_7455.jpeg",
-          "src": "/images/outings/beijing/03_IMG_7455.jpeg",
-          "caption": "北京 · 影像紀錄 #03"
-        },
-        {
-          "id": "beijing-04",
-          "filename": "IMG_7472.jpeg",
-          "src": "/images/outings/beijing/04_IMG_7472.jpeg",
-          "caption": "北京 · 影像紀錄 #04"
-        },
-        {
-          "id": "beijing-05",
-          "filename": "IMG_7480.jpeg",
-          "src": "/images/outings/beijing/05_IMG_7480.jpeg",
-          "caption": "北京 · 影像紀錄 #05"
-        },
-        {
-          "id": "beijing-06",
-          "filename": "IMG_7492.jpeg",
-          "src": "/images/outings/beijing/06_IMG_7492.jpeg",
-          "caption": "北京 · 影像紀錄 #06"
-        },
-        {
-          "id": "beijing-07",
-          "filename": "IMG_7494.jpeg",
-          "src": "/images/outings/beijing/07_IMG_7494.jpeg",
-          "caption": "北京 · 影像紀錄 #07"
-        },
-        {
-          "id": "beijing-08",
-          "filename": "IMG_7604.jpeg",
-          "src": "/images/outings/beijing/08_IMG_7604.jpeg",
-          "caption": "北京 · 影像紀錄 #08"
-        },
-        {
-          "id": "beijing-09",
-          "filename": "IMG_7617.jpeg",
-          "src": "/images/outings/beijing/09_IMG_7617.jpeg",
-          "caption": "北京 · 影像紀錄 #09"
-        },
-        {
-          "id": "beijing-10",
-          "filename": "IMG_7637.jpeg",
-          "src": "/images/outings/beijing/10_IMG_7637.jpeg",
-          "caption": "北京 · 影像紀錄 #10"
-        },
-        {
-          "id": "beijing-11",
-          "filename": "IMG_7655.jpeg",
-          "src": "/images/outings/beijing/11_IMG_7655.jpeg",
-          "caption": "北京 · 影像紀錄 #11"
-        },
-        {
-          "id": "beijing-12",
-          "filename": "IMG_7717.jpeg",
-          "src": "/images/outings/beijing/12_IMG_7717.jpeg",
-          "caption": "北京 · 影像紀錄 #12"
-        },
-        {
-          "id": "beijing-13",
-          "filename": "IMG_7836.jpeg",
-          "src": "/images/outings/beijing/13_IMG_7836.jpeg",
-          "caption": "北京 · 影像紀錄 #13"
-        },
-        {
-          "id": "beijing-14",
-          "filename": "IMG_7869.jpeg",
-          "src": "/images/outings/beijing/14_IMG_7869.jpeg",
-          "caption": "北京 · 影像紀錄 #14"
-        },
-        {
-          "id": "beijing-15",
-          "filename": "IMG_7984.jpeg",
-          "src": "/images/outings/beijing/15_IMG_7984.jpeg",
-          "caption": "北京 · 影像紀錄 #15"
-        },
-        {
-          "id": "beijing-16",
-          "filename": "IMG_8127.jpeg",
-          "src": "/images/outings/beijing/16_IMG_8127.jpeg",
-          "caption": "北京 · 影像紀錄 #16"
-        },
-        {
-          "id": "beijing-17",
-          "filename": "IMG_8142.jpeg",
-          "src": "/images/outings/beijing/17_IMG_8142.jpeg",
-          "caption": "北京 · 影像紀錄 #17"
-        },
-        {
-          "id": "beijing-18",
-          "filename": "IMG_8183.jpeg",
-          "src": "/images/outings/beijing/18_IMG_8183.jpeg",
-          "caption": "北京 · 影像紀錄 #18"
-        },
-        {
-          "id": "beijing-19",
-          "filename": "IMG_8191.jpeg",
-          "src": "/images/outings/beijing/19_IMG_8191.jpeg",
-          "caption": "北京 · 影像紀錄 #19"
-        },
-        {
-          "id": "beijing-20",
-          "filename": "IMG_8198.jpeg",
-          "src": "/images/outings/beijing/20_IMG_8198.jpeg",
-          "caption": "北京 · 影像紀錄 #20"
-        },
-        {
-          "id": "beijing-21",
-          "filename": "IMG_8219.jpeg",
-          "src": "/images/outings/beijing/21_IMG_8219.jpeg",
-          "caption": "北京 · 影像紀錄 #21"
-        },
-        {
-          "id": "beijing-22",
-          "filename": "IMG_8234.jpeg",
-          "src": "/images/outings/beijing/22_IMG_8234.jpeg",
-          "caption": "北京 · 影像紀錄 #22"
-        },
-        {
-          "id": "beijing-23",
-          "filename": "IMG_8343.jpeg",
-          "src": "/images/outings/beijing/23_IMG_8343.jpeg",
-          "caption": "北京 · 影像紀錄 #23"
-        },
-        {
-          "id": "beijing-24",
-          "filename": "IMG_8363.jpeg",
-          "src": "/images/outings/beijing/24_IMG_8363.jpeg",
-          "caption": "北京 · 影像紀錄 #24"
         }
       ]
     },
